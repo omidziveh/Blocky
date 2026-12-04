@@ -104,3 +104,7 @@ While the project covers the majority of requirements, the following are identif
 
 ---
 *This project was developed as part of the curriculum for the Fundamentals of Programming course.*
+
+## Building
+
+Requires a C compiler and CMake. See `CMakeLists.txt`.
